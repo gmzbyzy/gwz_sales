@@ -11,5 +11,6 @@ SELECT
   (turnover / qty) * 0.6 AS purchase_cost
 FROM nomadic-groove-494609-g5.course16.gwz_sales
 
-git remote set-url origin https://github.com/GamzeTdk/gwz_sales.git
+git remote set-url origin https://github.com/gmzbyzy/gwz_sales.git
+``
 ``
