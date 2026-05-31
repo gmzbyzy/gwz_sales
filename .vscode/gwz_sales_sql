@@ -1,6 +1,15 @@
 SELECT
 date_date,
 SUM(turnover) AS turnover
-FROM `data-analytics-469406.course14.gwz_sales`
+FROM nomadic-groove-494609-g5.course16.gwz_sales
 GROUP BY date_date
 ORDER BY date_date
+
+SELECT
+  *,
+  turnover / qty AS unit_price,
+  (turnover / qty) * 0.6 AS purchase_cost
+FROM nomadic-groove-494609-g5.course16.gwz_sales
+
+git remote set-url origin https://github.com/GamzeTdk/gwz_sales.git
+``
